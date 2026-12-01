@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A responsive calculator by Gulina Khan"><title>Calculator | Gulina Khan</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><main class="calculator" aria-label="Calculator"><header><h1>Calculator</h1><div class="tools"><button id="history-toggle" aria-label="Calculation history" aria-expanded="false" title="History">◷</button><button id="theme" aria-label="Switch theme" title="Switch theme">☀</button></div></header><section class="display" aria-label="Calculator display"><div id="expression"></div><output id="result" aria-live="polite">0</output></section><section class="keys" aria-label="Calculator keypad">
+<button data-key="AC" class="clear">AC</button><button data-key="Backspace" aria-label="Delete">⌫</button><button data-key="%">%</button><button data-key="/" class="operator" aria-label="Divide">÷</button>
+<button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button data-key="*" class="operator" aria-label="Multiply">×</button>
+<button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button data-key="-" class="operator" aria-label="Subtract">−</button>
+<button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button data-key="+" class="operator" aria-label="Add">+</button>
+<button data-key="sign" aria-label="Change sign">±</button><button data-key="0">0</button><button data-key=".">.</button><button data-key="=" class="equals">=</button></section>
+<section id="history" hidden><div class="history-header"><h2>History</h2><button id="clear-history">Clear</button></div><ol id="history-list"></ol></section><footer>Simple. Smart. Precise.<span>Developed by Gulina Khan</span></footer></main></body></html>
